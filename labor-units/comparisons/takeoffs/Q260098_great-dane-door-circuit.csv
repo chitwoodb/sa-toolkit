@@ -1,0 +1,27 @@
+line,description,qty,col,sa_hours,note,neca-mlu-2015
+1,3/4in EMT high section (disconnect to opener box),72,difficult,,,1125
+2,3/4in EMT drop to button box,8,normal,,,1125
+3,3/4in set-screw couplings,7,difficult,,,1135
+4,3/4in set-screw connectors high,3,difficult,,,1162
+5,3/4in set-screw connector button box,1,normal,,,1162
+6,One-hole straps up to 1in,14,difficult,,,4787
+7,1/4in hammer-drive anchors masonry,14,difficult,,,4737
+8,4-11/16in square box opener,1,difficult,,,1040
+9,4in square box buttons,1,normal,,,1038
+10,Blank cover opener box,1,difficult,,,1033
+11,Blank cover button box,1,normal,,,1033
+12,#12 THHN pull (4 x 75 ft),300,difficult,,,5017
+13,#14 THHN control pull (10 x 14 ft),140,difficult,,,5016
+14,Land 4 conductors in existing disconnect,4,normal,0.40,no book unit - SA allowance 0.10 each,
+15,Wire-nut caps in opener box,4,difficult,,,5594
+16,Sensor drops: 3/4in EMT above 10 ft,21,difficult,,,1125
+17,Sensor drops: 3/4in EMT below 10 ft,10,normal,,,1125
+18,Sensor drops: couplings,2,difficult,,,1135
+19,Sensor drops: connector at opener box,1,difficult,,,1162
+20,Sensor drops: connectors low,3,normal,,,1162
+21,Sensor drops: straps high,5,difficult,,,4787
+22,Sensor drops: straps low,2,normal,,,4787
+23,Sensor drops: anchors high,5,difficult,,,4737
+24,Sensor drops: anchors low,2,normal,,,4737
+25,Sensor drops: 4in square boxes,2,normal,,,1038
+26,Sensor drops: blank covers,2,normal,,,1033

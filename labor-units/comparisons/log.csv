@@ -1,0 +1,2 @@
+job,date,description,book,raw_manhours,factor,adjusted_manhours,gap_lines,quoted_manhours,actual_manhours,actual_source,note
+Q260098,2026-11-27,"Great Dane garage door circuit + sensor drops, masonry, rework",neca-mlu-2015,18.61,1.25,23.27,0,32,,,
